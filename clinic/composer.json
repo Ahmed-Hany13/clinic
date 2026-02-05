@@ -1,0 +1,12 @@
+{
+    "name": "eraasoft-331/oop",
+    "type": "mit",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Eraasoft331\\Oop\\": "App/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {}
+}
